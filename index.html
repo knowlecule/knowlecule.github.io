@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowlecule · 分子知识</title>
+  <meta name="description" content="分子知识 Knowlecule 官方聚合主页：分子知识本体、分子健康、分子生物、分子环境与分子时尚。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-rule"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-en">KNOWLECULE</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-zh">分子知识</span>
+      </a>
+      <div class="nav-group">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#verticals" data-i18n="navVerticals">知识矩阵</a>
+          <a href="#channels" data-i18n="navChannels">官方渠道</a>
+          <a href="#projects" data-i18n="navProjects">开源项目</a>
+        </nav>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow" data-i18n="heroEyebrow">KNOWLECULE · OFFICIAL DIRECTORY</div>
+        <div class="hero-grid">
+          <h1 class="hero-title">
+            Knowlecule
+            <span data-i18n="heroSub">分子知识</span>
+          </h1>
+          <p class="hero-copy" id="heroTagline"></p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-num">05</span>
+            <span class="metric-label" data-i18n="metricVerticals">Knowledge Verticals · 五大领域</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">05</span>
+            <span class="metric-label" data-i18n="metricChannels">Official Platforms · 全网渠道</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">A1–B2</span>
+            <span class="metric-label" data-i18n="metricOpen">Open Learning · 开源交互项目</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="verticals">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-num">01</span>
+            <h2 class="section-title" data-i18n="secVerticals">分子知识矩阵</h2>
+          </div>
+          <span class="section-sub">FIVE PILLARS</span>
+        </div>
+        <div class="verticals-grid" id="verticalsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="channels">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-num">02</span>
+            <h2 class="section-title" data-i18n="secChannels">官方聚合渠道</h2>
+          </div>
+          <span class="section-sub">GLOBAL PLATFORMS</span>
+        </div>
+        <div class="channel-list" id="channelList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-num">03</span>
+            <h2 class="section-title" data-i18n="secProjects">开源学习产品</h2>
+          </div>
+          <span class="section-sub">SELECTED WORKS</span>
+        </div>
+        <div id="projectsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Knowlecule · 分子知识</span>
+      <div class="footer-links">
+        <a href="https://github.com/knowlecule" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://knowlecule.github.io/knowlecule-french/" target="_blank" rel="noopener">Knowlecule French</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script>
+    (function () {
+      const cfg = window.KNOWLECULE_SITE;
+      let lang = 'zh';
+
+      const UI = {
+        zh: {
+          navVerticals: '知识矩阵',
+          navChannels: '官方渠道',
+          navProjects: '开源项目',
+          heroEyebrow: 'KNOWLECULE · OFFICIAL DIRECTORY',
+          heroSub: '分子知识 · 官方聚合主页',
+          metricVerticals: '五大垂直领域',
+          metricChannels: '全网官方渠道',
+          metricOpen: '开源学习项目',
+          secVerticals: '分子知识矩阵',
+          secChannels: '官方聚合渠道',
+          secProjects: '开源学习产品',
+          openSite: '进入学习 ↗',
+          viewRepo: 'GitHub 仓库'
+        },
+        en: {
+          navVerticals: 'Verticals',
+          navChannels: 'Channels',
+          navProjects: 'Projects',
+          heroEyebrow: 'KNOWLECULE · OFFICIAL DIRECTORY',
+          heroSub: 'INDEPENDENT KNOWLEDGE HOUSE',
+          metricVerticals: 'Knowledge Verticals',
+          metricChannels: 'Official Channels',
+          metricOpen: 'Open Learning System',
+          secVerticals: 'Knowledge Matrix',
+          secChannels: 'Official Channels',
+          secProjects: 'Open Projects',
+          openSite: 'Launch App ↗',
+          viewRepo: 'Repository'
+        }
+      };
+
+      function render() {
+        const t = UI[lang];
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.getElementById('langToggle').textContent = lang === 'zh' ? 'EN' : '中文';
+        document.getElementById('heroTagline').textContent = lang === 'zh' ? cfg.brand.taglineZh : cfg.brand.taglineEn;
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (t[key]) el.textContent = t[key];
+        });
+
+        const vGrid = document.getElementById('verticalsGrid');
+        vGrid.innerHTML = cfg.verticals.map(v => `
+          <article class="vertical-card">
+            <div>
+              <div class="vertical-top">
+                <span class="vertical-num">${v.num}</span>
+                <span class="vertical-tag">${v.tag}</span>
+              </div>
+              <h3 class="vertical-name">${lang === 'zh' ? v.nameZh : v.nameEn}</h3>
+              <div class="vertical-en">${lang === 'zh' ? v.nameEn : v.nameZh}</div>
+            </div>
+            <p class="vertical-desc">${lang === 'zh' ? v.descZh : v.descEn}</p>
+          </article>
+        `).join('');
+
+        const cList = document.getElementById('channelList');
+        cList.innerHTML = cfg.channels.map(c => `
+          <a class="channel-row" href="${c.url}" target="_blank" rel="noopener">
+            <div class="channel-name-col">
+              <span class="channel-name">${c.name}</span>
+              <span class="channel-zh">${c.zh}</span>
+            </div>
+            <div class="channel-role">${lang === 'zh' ? c.roleZh : c.roleEn}</div>
+            <div class="channel-handle">${c.handle}</div>
+            <div class="channel-arrow" aria-hidden="true">↗</div>
+          </a>
+        `).join('');
+
+        const pList = document.getElementById('projectsList');
+        pList.innerHTML = cfg.projects.map(p => `
+          <article class="project-card">
+            <div>
+              <div class="project-code">${p.code}</div>
+              <h3 class="project-title">${p.title}</h3>
+              <p class="project-desc">${lang === 'zh' ? p.descZh : p.descEn}</p>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-primary" href="${p.liveUrl}" target="_blank" rel="noopener">${t.openSite}</a>
+              <a class="btn btn-ghost" href="${p.repoUrl}" target="_blank" rel="noopener">${t.viewRepo}</a>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      document.getElementById('langToggle').addEventListener('click', () => {
+        lang = lang === 'zh' ? 'en' : 'zh';
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
