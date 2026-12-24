@@ -1,105 +1,114 @@
 window.KNOWLECULE_SITE = {
   brand: {
-    en: 'KNOWLECULE',
+    en: 'Knowlecule',
     zh: '分子知识',
-    taglineZh: '以研究机构的严谨与编辑部的审美，构建跨学科知识矩阵。',
-    taglineEn: 'An independent knowledge house spanning finance, health, life sciences, environment, and fashion.'
+    leadZh: '把复杂的商业、科学与产业演进，拆解为清晰可读的知识分子。',
+    leadEn: 'We explore the stories, strategies, and science behind the world’s most influential companies, industries, and innovations.'
   },
-  verticals: [
-    {
-      num: '01',
-      nameZh: '分子知识本体',
-      nameEn: 'Knowlecule Core',
-      tag: 'FLAGSHIP',
-      descZh: '全球商业史、金融市场、买方机构与深度研究叙事，拆解复杂系统背后的运行逻辑。',
-      descEn: 'Global business history, financial markets, institutional narratives, and structural deep dives.'
-    },
-    {
-      num: '02',
-      nameZh: '分子健康',
-      nameEn: 'Knowlecule Health',
-      tag: 'HEALTH',
-      descZh: '立足循证医学与代谢科学，关注睡眠、营养、运动与长期主义健康管理。',
-      descEn: 'Evidence-based medicine, metabolic science, sleep architecture, and long-term human performance.'
-    },
-    {
-      num: '03',
-      nameZh: '分子生物',
-      nameEn: 'Knowlecule Bio',
-      tag: 'LIFE SCIENCES',
-      descZh: '追踪生命科学前沿、生物技术突破与全球医药产业的底层演变。',
-      descEn: 'Frontiers in molecular biology, biotechnology, and the global pharmaceutical landscape.'
-    },
-    {
-      num: '04',
-      nameZh: '分子环境',
-      nameEn: 'Knowlecule Environment',
-      tag: 'CLIMATE & ENERGY',
-      descZh: '聚焦能源转型、气候经济、可持续材料与现代城市生态的系统观察。',
-      descEn: 'Energy transition, climate economics, sustainable materials, and resilient urban ecosystems.'
-    },
-    {
-      num: '05',
-      nameZh: '分子时尚',
-      nameEn: 'Knowlecule Fashion',
-      tag: 'CULTURE & DESIGN',
-      descZh: '解构奢侈品工业、设计史、廓形语言与当代消费文化的审美演进。',
-      descEn: 'Luxury houses, design history, sartorial craft, and the economics of contemporary culture.'
-    }
-  ],
-  channels: [
+  flagshipChannels: [
     {
       id: 'linkedin',
       name: 'LinkedIn',
       zh: '领英',
-      roleZh: '专业网络 · 深度文章与机构动态',
-      roleEn: 'Professional Network · Long-form Notes & Institutional Updates',
       handle: 'Knowlecule',
-      url: 'https://www.linkedin.com/'
+      url: 'https://www.linkedin.com/company/knowlecule/'
     },
     {
       id: 'youtube',
       name: 'YouTube',
       zh: 'YouTube',
-      roleZh: '长视频纪录片 · 全球商业与专题精讲',
-      roleEn: 'Long-form Video Essays · Documentaries & Research Briefings',
       handle: '@Knowlecule',
-      url: 'https://www.youtube.com/channel/UCDuJlmcCmI_LtUtgxlEv7Pw'
+      url: 'https://www.youtube.com/@Knowlecule'
     },
     {
       id: 'bilibili',
       name: 'Bilibili',
       zh: '哔哩哔哩',
-      roleZh: '中文深度视频 · 影像档案与知识专栏',
-      roleEn: 'Chinese Video Essays · Visual Archives & Series',
-      handle: '分子知识 Knowlecule',
-      url: 'https://www.bilibili.com/'
+      handle: '分子知识',
+      url: 'https://space.bilibili.com/3691008845941390'
     },
     {
       id: 'xiaohongshu',
       name: 'Xiaohongshu',
       zh: '小红书',
-      roleZh: '图文策展 · 轻阅读笔记与视觉卡片',
-      roleEn: 'Curated Visual Notes · Concise Research Cards',
       handle: '分子知识 Knowlecule',
-      url: 'https://www.xiaohongshu.com/'
+      url: 'https://www.xiaohongshu.com/user/profile/67ae23c4000000000d00aa77'
     },
     {
       id: 'douyin',
       name: 'Douyin',
       zh: '抖音',
-      roleZh: '短视频洞察 · 核心观点与日常切片',
-      roleEn: 'Short-form Explainers · Key Takeaways & Highlights',
       handle: '分子知识 Knowlecule',
-      url: 'https://www.douyin.com/'
+      url: 'https://www.douyin.com/user/MS4wLjABAAAAy8omANHDc7KacWpg8l7xPOl23LjbO1w2MqC-ZXwzq1s'
+    }
+  ],
+  verticals: [
+    {
+      num: '01',
+      nameZh: '分子知识本体',
+      nameEn: 'Knowlecule',
+      descZh: '全球商业史、华尔街资本博弈、买方机构与经典非虚构精读。',
+      descEn: 'Global business history, capital markets, buy-side institutions, and non-fiction deep dives.',
+      links: [
+        { labelZh: '领英', labelEn: 'LinkedIn', url: 'https://www.linkedin.com/company/knowlecule/' },
+        { labelZh: 'YouTube', labelEn: 'YouTube', url: 'https://www.youtube.com/@Knowlecule' },
+        { labelZh: 'Bilibili', labelEn: 'Bilibili', url: 'https://space.bilibili.com/3691008845941390' },
+        { labelZh: '小红书', labelEn: 'RED', url: 'https://www.xiaohongshu.com/user/profile/67ae23c4000000000d00aa77' },
+        { labelZh: '抖音', labelEn: 'Douyin', url: 'https://www.douyin.com/user/MS4wLjABAAAAy8omANHDc7KacWpg8l7xPOl23LjbO1w2MqC-ZXwzq1s' }
+      ]
+    },
+    {
+      num: '02',
+      nameZh: '分子健康',
+      nameEn: 'Knowlecule Health',
+      descZh: '把复杂的健康知识讲清楚——关注循证医学科普、健康管理、日常护理与生活方式。',
+      descEn: 'Evidence-based medical literacy, preventive health management, clinical care, and longevity.',
+      links: [
+        { labelZh: 'Bilibili', labelEn: 'Bilibili', url: 'https://space.bilibili.com/504610658' },
+        { labelZh: '小红书', labelEn: 'RED', url: 'https://www.xiaohongshu.com/user/profile/62615f8d000000002102140c' }
+      ]
+    },
+    {
+      num: '03',
+      nameZh: '分子生物',
+      nameEn: 'Knowlecule Bio',
+      descZh: '从疾病机制、治疗靶点到药物原理与生物医药产业，把复杂的生命科学讲透。',
+      descEn: 'From disease mechanisms and therapeutic targets to drug modalities and the biotech industry.',
+      links: [
+        { labelZh: 'Bilibili', labelEn: 'Bilibili', url: 'https://space.bilibili.com/14305436' },
+        { labelZh: '小红书', labelEn: 'RED', url: 'https://www.xiaohongshu.com/user/profile/63f4b459000000001001d858' },
+        { labelZh: '抖音', labelEn: 'Douyin', url: 'https://www.douyin.com/user/MS4wLjABAAAA0LzX9-xEFEmPWNU5hpI0Khr7kmhc4zoupPRgKpQ45NfvXW6n4P69qiJbzVyC0fGy' }
+      ]
+    },
+    {
+      num: '04',
+      nameZh: '分子环境',
+      nameEn: 'Knowlecule Environment',
+      descZh: '用通俗严谨的科学视角解读环境事件、能源转型、气候经济与城市生态。',
+      descEn: 'Scientific analysis of environmental events, energy transition, water & resource economics.',
+      links: [
+        { labelZh: 'Bilibili', labelEn: 'Bilibili', url: 'https://space.bilibili.com/411006111' },
+        { labelZh: '小红书', labelEn: 'RED', url: 'https://www.xiaohongshu.com/user/profile/68f21d2b0000000037001717' },
+        { labelZh: '抖音', labelEn: 'Douyin', url: 'https://www.douyin.com/user/MS4wLjABAAAA6mcnZU9T2a3xdl2GYtjp9eMtq47ONgsf3AkAVeQqob4yy0XxNnBpWUKWiF85ca-K' }
+      ]
+    },
+    {
+      num: '05',
+      nameZh: '分子时尚',
+      nameEn: 'Knowlecule Fashion',
+      descZh: '解构奢侈品工业、时装设计史、艺术审美体系与现代消费文化。',
+      descEn: 'Deconstructing luxury houses, fashion & art history, design craft, and consumer culture.',
+      links: [
+        { labelZh: 'Bilibili', labelEn: 'Bilibili', url: 'https://space.bilibili.com/562673622' },
+        { labelZh: '抖音', labelEn: 'Douyin', url: 'https://www.douyin.com/user/MS4wLjABAAAAccGobllWFepRbphkC9Ls46vWq-Ox6hq1oSKcYij8ctPMO87g5zxdjkh702PD8EwU' }
+      ]
     }
   ],
   projects: [
     {
-      code: 'OPEN LEARNING',
       title: 'Knowlecule French · A1 → B2',
-      descZh: '覆盖法语零基础至 DELF B2 的开源交互式自学系统（113 课 · 3,090 词 · 发音与默写）。',
-      descEn: 'Free interactive French curriculum from A1 to B2 — 113 lessons, 3,090 terms, audio & quizzes.',
+      descZh: '免费开源的交互式法语自学课程（113 课 · 3,090 词 · 标准发音与默写）。',
+      descEn: 'Free, open interactive French curriculum from A1 to B2 (113 lessons · 3,090 terms).',
       liveUrl: 'https://knowlecule.github.io/knowlecule-french/',
       repoUrl: 'https://github.com/knowlecule/knowlecule-french'
     }

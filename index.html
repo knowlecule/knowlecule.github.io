@@ -4,107 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Knowlecule · 分子知识</title>
-  <meta name="description" content="分子知识 Knowlecule 官方聚合主页：分子知识本体、分子健康、分子生物、分子环境与分子时尚。">
+  <meta name="description" content="分子知识 Knowlecule 官方主页：分子知识本体、分子健康、分子生物、分子环境与分子时尚。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="top-rule"></div>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand-lockup">
-        <span class="brand-en">KNOWLECULE</span>
-        <span class="brand-sep">/</span>
-        <span class="brand-zh">分子知识</span>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a href="#top" class="wordmark">
+        <span class="wordmark-dot"></span>
+        <span>KNOWLECULE · 分子知识</span>
       </a>
-      <div class="nav-group">
-        <nav class="nav-links" aria-label="Primary navigation">
-          <a href="#verticals" data-i18n="navVerticals">知识矩阵</a>
-          <a href="#channels" data-i18n="navChannels">官方渠道</a>
-          <a href="#projects" data-i18n="navProjects">开源项目</a>
-        </nav>
-        <button id="langToggle" class="lang-btn" type="button">EN</button>
-      </div>
+      <button id="langToggle" class="lang-switch" type="button">EN</button>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-eyebrow" data-i18n="heroEyebrow">KNOWLECULE · OFFICIAL DIRECTORY</div>
-        <div class="hero-grid">
-          <h1 class="hero-title">
-            Knowlecule
-            <span data-i18n="heroSub">分子知识</span>
-          </h1>
-          <p class="hero-copy" id="heroTagline"></p>
-        </div>
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <span class="metric-num">05</span>
-            <span class="metric-label" data-i18n="metricVerticals">Knowledge Verticals · 五大领域</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-num">05</span>
-            <span class="metric-label" data-i18n="metricChannels">Official Platforms · 全网渠道</span>
-          </div>
-          <div class="metric-item">
-            <span class="metric-num">A1–B2</span>
-            <span class="metric-label" data-i18n="metricOpen">Open Learning · 开源交互项目</span>
-          </div>
-        </div>
-      </div>
+  <main id="top" class="shell">
+    <section class="intro">
+      <h1 class="intro-title" id="heroTitle"></h1>
+      <p class="intro-lead" id="heroLead"></p>
+      <div class="channels-bar" id="flagshipBar"></div>
     </section>
 
-    <section class="section" id="verticals">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head-left">
-            <span class="section-num">01</span>
-            <h2 class="section-title" data-i18n="secVerticals">分子知识矩阵</h2>
-          </div>
-          <span class="section-sub">FIVE PILLARS</span>
-        </div>
-        <div class="verticals-grid" id="verticalsGrid"></div>
+    <section class="block" id="divisions">
+      <div class="block-header">
+        <span class="block-eyebrow" id="divEyebrow">DIVISIONS · 知识矩阵</span>
+        <span class="block-count">01 — 05</span>
       </div>
+      <div class="division-list" id="divisionList"></div>
     </section>
 
-    <section class="section" id="channels">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head-left">
-            <span class="section-num">02</span>
-            <h2 class="section-title" data-i18n="secChannels">官方聚合渠道</h2>
-          </div>
-          <span class="section-sub">GLOBAL PLATFORMS</span>
-        </div>
-        <div class="channel-list" id="channelList"></div>
+    <section class="block" id="projects">
+      <div class="block-header">
+        <span class="block-eyebrow" id="projEyebrow">OPEN INITIATIVE · 开源项目</span>
       </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head-left">
-            <span class="section-num">03</span>
-            <h2 class="section-title" data-i18n="secProjects">开源学习产品</h2>
-          </div>
-          <span class="section-sub">SELECTED WORKS</span>
-        </div>
-        <div id="projectsList"></div>
-      </div>
+      <div id="projectList"></div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
+  <footer class="footer">
+    <div class="shell footer-inner">
       <span>© 2026 Knowlecule · 分子知识</span>
-      <div class="footer-links">
+      <div class="footer-nav">
+        <a href="https://www.linkedin.com/company/knowlecule/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.youtube.com/@Knowlecule" target="_blank" rel="noopener">YouTube</a>
         <a href="https://github.com/knowlecule" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://knowlecule.github.io/knowlecule-french/" target="_blank" rel="noopener">Knowlecule French</a>
       </div>
     </div>
   </footer>
@@ -115,89 +61,69 @@
       const cfg = window.KNOWLECULE_SITE;
       let lang = 'zh';
 
-      const UI = {
-        zh: {
-          navVerticals: '知识矩阵',
-          navChannels: '官方渠道',
-          navProjects: '开源项目',
-          heroEyebrow: 'KNOWLECULE · OFFICIAL DIRECTORY',
-          heroSub: '分子知识 · 官方聚合主页',
-          metricVerticals: '五大垂直领域',
-          metricChannels: '全网官方渠道',
-          metricOpen: '开源学习项目',
-          secVerticals: '分子知识矩阵',
-          secChannels: '官方聚合渠道',
-          secProjects: '开源学习产品',
-          openSite: '进入学习 ↗',
-          viewRepo: 'GitHub 仓库'
-        },
-        en: {
-          navVerticals: 'Verticals',
-          navChannels: 'Channels',
-          navProjects: 'Projects',
-          heroEyebrow: 'KNOWLECULE · OFFICIAL DIRECTORY',
-          heroSub: 'INDEPENDENT KNOWLEDGE HOUSE',
-          metricVerticals: 'Knowledge Verticals',
-          metricChannels: 'Official Channels',
-          metricOpen: 'Open Learning System',
-          secVerticals: 'Knowledge Matrix',
-          secChannels: 'Official Channels',
-          secProjects: 'Open Projects',
-          openSite: 'Launch App ↗',
-          viewRepo: 'Repository'
-        }
+      const ICONS = {
+        linkedin: '<svg class="channel-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>',
+        youtube: '<svg class="channel-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2C1.96 8.9 1.96 12 1.96 12s0 3.1.46 4.81a2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95c.46-1.71.46-4.81.46-4.81s0-3.1-.46-4.81ZM10 15.15V8.85L15.45 12 10 15.15Z"/></svg>',
+        bilibili: '<svg class="channel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="3"/><path d="m8 3 2.5 3.5M16 3l-2.5 3.5M9 12v2M15 12v2"/></svg>',
+        xiaohongshu: '<svg class="channel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M7.5 9.5h9M7.5 14.5h9M12 7v10"/></svg>',
+        douyin: '<svg class="channel-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>'
       };
 
       function render() {
-        const t = UI[lang];
-        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-        document.getElementById('langToggle').textContent = lang === 'zh' ? 'EN' : '中文';
-        document.getElementById('heroTagline').textContent = lang === 'zh' ? cfg.brand.taglineZh : cfg.brand.taglineEn;
+        const isZh = lang === 'zh';
+        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+        document.getElementById('langToggle').textContent = isZh ? 'EN' : '中文';
 
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-          const key = el.getAttribute('data-i18n');
-          if (t[key]) el.textContent = t[key];
-        });
+        document.getElementById('heroTitle').innerHTML = isZh
+          ? `Knowlecule <span class="zh-sub">分子知识</span>`
+          : `Knowlecule`;
 
-        const vGrid = document.getElementById('verticalsGrid');
-        vGrid.innerHTML = cfg.verticals.map(v => `
-          <article class="vertical-card">
+        document.getElementById('heroLead').textContent = isZh ? cfg.brand.leadZh : cfg.brand.leadEn;
+        document.getElementById('divEyebrow').textContent = isZh ? 'DIVISIONS · 知识矩阵' : 'DIVISIONS';
+        document.getElementById('projEyebrow').textContent = isZh ? 'OPEN INITIATIVE · 开源项目' : 'OPEN INITIATIVE';
+
+        document.getElementById('flagshipBar').innerHTML = cfg.flagshipChannels.map(c => `
+          <a class="channel-card" href="${c.url}" target="_blank" rel="noopener">
+            <div class="channel-card-top">
+              ${ICONS[c.id] || ''}
+              <span class="channel-ext">↗</span>
+            </div>
             <div>
-              <div class="vertical-top">
-                <span class="vertical-num">${v.num}</span>
-                <span class="vertical-tag">${v.tag}</span>
-              </div>
-              <h3 class="vertical-name">${lang === 'zh' ? v.nameZh : v.nameEn}</h3>
-              <div class="vertical-en">${lang === 'zh' ? v.nameEn : v.nameZh}</div>
+              <div class="channel-label">${isZh ? c.zh : c.name}</div>
+              <span class="channel-sub">${c.handle}</span>
             </div>
-            <p class="vertical-desc">${lang === 'zh' ? v.descZh : v.descEn}</p>
-          </article>
-        `).join('');
-
-        const cList = document.getElementById('channelList');
-        cList.innerHTML = cfg.channels.map(c => `
-          <a class="channel-row" href="${c.url}" target="_blank" rel="noopener">
-            <div class="channel-name-col">
-              <span class="channel-name">${c.name}</span>
-              <span class="channel-zh">${c.zh}</span>
-            </div>
-            <div class="channel-role">${lang === 'zh' ? c.roleZh : c.roleEn}</div>
-            <div class="channel-handle">${c.handle}</div>
-            <div class="channel-arrow" aria-hidden="true">↗</div>
           </a>
         `).join('');
 
-        const pList = document.getElementById('projectsList');
-        pList.innerHTML = cfg.projects.map(p => `
-          <article class="project-card">
+        document.getElementById('divisionList').innerHTML = cfg.verticals.map(v => `
+          <article class="division-item">
+            <div class="division-num">${v.num}</div>
             <div>
-              <div class="project-code">${p.code}</div>
-              <h3 class="project-title">${p.title}</h3>
-              <p class="project-desc">${lang === 'zh' ? p.descZh : p.descEn}</p>
+              <div class="division-head">
+                <div class="division-title-wrap">
+                  <h2 class="division-title">${isZh ? v.nameZh : v.nameEn}</h2>
+                  <span class="division-en">${isZh ? v.nameEn : v.nameZh}</span>
+                </div>
+                <div class="division-links">
+                  ${v.links.map(l => `
+                    <a class="pill-link" href="${l.url}" target="_blank" rel="noopener">${isZh ? l.labelZh : l.labelEn} ↗</a>
+                  `).join('')}
+                </div>
+              </div>
+              <p class="division-desc">${isZh ? v.descZh : v.descEn}</p>
             </div>
-            <div class="project-actions">
-              <a class="btn btn-primary" href="${p.liveUrl}" target="_blank" rel="noopener">${t.openSite}</a>
-              <a class="btn btn-ghost" href="${p.repoUrl}" target="_blank" rel="noopener">${t.viewRepo}</a>
+          </article>
+        `).join('');
+
+        document.getElementById('projectList').innerHTML = cfg.projects.map(p => `
+          <article class="initiative-box">
+            <div>
+              <h3 class="initiative-title">${p.title}</h3>
+              <p class="initiative-desc">${isZh ? p.descZh : p.descEn}</p>
+            </div>
+            <div class="initiative-actions">
+              <a class="action-btn" href="${p.liveUrl}" target="_blank" rel="noopener">${isZh ? '进入课程 ↗' : 'Open Course ↗'}</a>
+              <a class="action-btn subtle" href="${p.repoUrl}" target="_blank" rel="noopener">GitHub</a>
             </div>
           </article>
         `).join('');
